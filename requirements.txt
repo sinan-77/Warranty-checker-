@@ -1,0 +1,7 @@
+undetected-chromedriver
+selenium
+beautifulsoup4
+requests
+pandas
+openpyxl
+webdriver-manager
